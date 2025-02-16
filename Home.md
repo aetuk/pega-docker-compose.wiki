@@ -11,7 +11,7 @@ Error response from daemon: No such image: pega-docker.downloads.pega.com/conste
 
 Picked up JAVA_TOOL_OPTIONS: -Duser.home=/usr/share/pegauser
 [0.036s][warning][os,thread] Failed to start thread "GC Thread#0" - pthread_create failed (EPERM) for attributes: stacksize: 1024k, guardsize: 4k, detached.
-#
-# There is insufficient memory for the Java Runtime Environment to continue.
-# Cannot create worker GC thread. Out of system resources.
-# An error report file with more informa
+
+`There is insufficient memory for the Java Runtime Environment to continue.`
+`Cannot create worker GC thread. Out of system resources.`
+`An error report file with more informa`
